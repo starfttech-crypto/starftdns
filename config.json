@@ -1,9 +1,5 @@
 {
   "dns": "http://altivox.icu:80",
-  "backup": [
-    "http://nwss.casa",
-    "https://expacedlti.top",
-    "http://ilhaazul.cc"
-  ],
+  "backup": [],
   "proxy": ""
 }
