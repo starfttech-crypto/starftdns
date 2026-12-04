@@ -1,5 +1,8 @@
 {
   "dns": "http://altivox.icu:80",
-  "backup": [],
+  "backup": [
+    "http://altivox.icu:80",
+    "http://euevc2.top"
+  ],
   "proxy": ""
 }
